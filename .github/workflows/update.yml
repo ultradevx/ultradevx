@@ -1,0 +1,30 @@
+name: Update the profile
+
+# Brings the facts about Oopsdex in README.md up to date, see update.sh.
+on:
+  schedule:
+    - cron: "37 3 * * *" # 6:37 in Erbil
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update
+
+jobs:
+  update:
+    if: github.repository == 'ultradevx/ultradevx' # not in forks
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: ./update.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Save it, if something is new
+        run: |
+          git diff --quiet && exit
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update the facts about Oopsdex"
+          git push
