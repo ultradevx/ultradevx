@@ -21,16 +21,6 @@ I'm **ultradevx**, a full-stack engineer in Erbil, Iraq. I build web systems wit
   - [docs: add Angular NG0203 injection context entry](https://github.com/ultradevx/oopsdex/pull/1289) by [askarthemasss](https://github.com/askarthemasss)
 <!-- oopsdex: end -->
 
-## Projects
-
-| Project | What it is |
-|---|---|
-| [Oopsdex](https://github.com/ultradevx/oopsdex) | A handbook of error messages. Point it at a log to find the cause and the fix |
-| [LendLoop](https://github.com/ultradevx/LendLoop) | Borrow what you need, lend what you don't: sharing things with your neighbours |
-| [OpenGL Cross-Platform](https://github.com/ultradevx/OpenGL-Cross-Platform) | A starter kit that builds the same OpenGL project on Windows, Linux and macOS |
-| [Modern OpenGL Course](https://github.com/ultradevx/Modern-OpenGL-Course) | The code for my OpenGL course on Udemy |
-| [Portfolio](https://github.com/ultradevx/portfolio) | My portfolio, made with TypeScript and three.js |
-
 ## Work
 
 - **Senior full-stack developer at Korek Telecom:** a company-wide CRM used at about 100 points of sale, with Laravel services, Next.js screens and integrations with billing and order systems.
