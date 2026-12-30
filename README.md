@@ -14,11 +14,11 @@ I'm **ultradevx**, a full-stack engineer in Erbil, Iraq. I build web systems wit
 **Right now**
 
 - Newest version: [v0.25.0](https://github.com/ultradevx/oopsdex/releases/tag/v0.25.0), release number 32
-- **25 people from outside my team** have a merged [pull request](https://github.com/ultradevx/oopsdex/pulls?q=is%3Apr+is%3Amerged)
+- **27 people from outside my team** have a merged [pull request](https://github.com/ultradevx/oopsdex/pulls?q=is%3Apr+is%3Amerged)
 - The newest ones, thank you! 💛
+  - [Translate the website into Turkish](https://github.com/ultradevx/oopsdex/pull/1483) by [brawlokan12-maker](https://github.com/brawlokan12-maker)
+  - [Add documentation for Erlang badarith error](https://github.com/ultradevx/oopsdex/pull/1456) by [Manu-ranjan](https://github.com/Manu-ranjan)
   - [Fix doctor reporting success when all checks are skipped](https://github.com/ultradevx/oopsdex/pull/1346) by [The-WarLog](https://github.com/The-WarLog)
-  - [docs: add Kubernetes CrashLoopBackOff error](https://github.com/ultradevx/oopsdex/pull/1337) by [Kavish917](https://github.com/Kavish917)
-  - [docs: add Angular NG0203 injection context entry](https://github.com/ultradevx/oopsdex/pull/1289) by [askarthemasss](https://github.com/askarthemasss)
 <!-- oopsdex: end -->
 
 ## Work
