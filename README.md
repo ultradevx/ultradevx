@@ -2,7 +2,7 @@
 
 I'm **ultradevx**, a full-stack engineer in Erbil, Iraq. I build web systems with Laravel, React and Next.js, and I teach C++ graphics on Udemy.
 
-🌐 [ultradevx.dev](https://ultradevx.dev) · 💼 [Portfolio and CV](https://portfolio.ultradevx.dev) · 🔗 [LinkedIn](https://www.linkedin.com/in/mohammed-khalid-7ba012207/)
+🌐 [ultradevx.dev](https://ultradevx.dev), my work and my CV · 🔗 [LinkedIn](https://www.linkedin.com/in/mohammed-khalid-7ba012207/)
 
 ## What I'm working on
 
