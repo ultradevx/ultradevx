@@ -13,12 +13,12 @@ I'm **ultradevx**, a full-stack engineer in Erbil, Iraq. I build web systems wit
 <!-- oopsdex: start -->
 **Right now**
 
-- Newest version: [v0.25.0](https://github.com/ultradevx/oopsdex/releases/tag/v0.25.0), release number 32
-- **27 people from outside my team** have a merged [pull request](https://github.com/ultradevx/oopsdex/pulls?q=is%3Apr+is%3Amerged)
+- Newest version: [v0.27.0](https://github.com/ultradevx/oopsdex/releases/tag/v0.27.0), release number 34
+- **35 people from outside my team** have a merged [pull request](https://github.com/ultradevx/oopsdex/pulls?q=is%3Apr+is%3Amerged)
 - The newest ones, thank you! 💛
-  - [Translate the website into Turkish](https://github.com/ultradevx/oopsdex/pull/1483) by [brawlokan12-maker](https://github.com/brawlokan12-maker)
-  - [Add documentation for Erlang badarith error](https://github.com/ultradevx/oopsdex/pull/1456) by [Manu-ranjan](https://github.com/Manu-ranjan)
-  - [Fix doctor reporting success when all checks are skipped](https://github.com/ultradevx/oopsdex/pull/1346) by [The-WarLog](https://github.com/The-WarLog)
+  - [Add npm ci lockfile out of sync error](https://github.com/ultradevx/oopsdex/pull/1622) by [sumitkhond111-del](https://github.com/sumitkhond111-del)
+  - [list also understands Laravel, PostgreSQL and golang](https://github.com/ultradevx/oopsdex/pull/1608) by [Saksham576](https://github.com/Saksham576)
+  - [Test that the GitHub Action passes exclude patterns to check](https://github.com/ultradevx/oopsdex/pull/1607) by [jay23606](https://github.com/jay23606)
 <!-- oopsdex: end -->
 
 ## Work
