@@ -6,9 +6,9 @@ I'm **ultradevx**, a full-stack engineer in Erbil, Iraq. I build web systems wit
 
 ## What I'm working on
 
-**[Oopsdex](https://github.com/ultradevx/oopsdex)**: paste an error, get the fix. A free, open-source handbook of error messages and security problems, written and tested by developers. It works as a command-line tool, a [VS Code extension](https://marketplace.visualstudio.com/items?itemName=ultradevx.oopsdex), an MCP server for AI tools, and a [website](https://oopsdex.ultradevx.dev).
+**[Oopsdex](https://github.com/ultradevx/oopsdex)**: paste an error, get the fix. A free, open-source handbook of error messages and security problems, written and tested by developers. It works as a command-line tool, a [VS Code extension](https://marketplace.visualstudio.com/items?itemName=ultradevx.oopsdex), an MCP server for AI tools, and a [website](https://oopsdex.com).
 
-👉 New to open source? Oopsdex has [tasks for first-time contributors](https://oopsdex.ultradevx.dev/contribute/), with help along the way.
+👉 New to open source? Oopsdex has [tasks for first-time contributors](https://oopsdex.com/contribute/), with help along the way.
 
 <!-- oopsdex: start -->
 **Right now**
