@@ -13,7 +13,7 @@ I'm **ultradevx**, a full-stack engineer in Erbil, Iraq. I build web systems wit
 <!-- oopsdex: start -->
 **Right now**
 
-- Newest version: [v0.30.0](https://github.com/ultradevx/oopsdex/releases/tag/v0.30.0), release number 37
+- Newest version: [v0.31.0](https://github.com/ultradevx/oopsdex/releases/tag/v0.31.0), release number 38
 - **35 people from outside my team** have a merged [pull request](https://github.com/ultradevx/oopsdex/pulls?q=is%3Apr+is%3Amerged)
 - The newest ones, thank you! 💛
   - [Add hindi translation](https://github.com/ultradevx/oopsdex/pull/1654) by [Manu-ranjan](https://github.com/Manu-ranjan)
